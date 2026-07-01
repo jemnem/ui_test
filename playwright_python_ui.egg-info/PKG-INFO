@@ -1,9 +1,0 @@
-Metadata-Version: 2.4
-Name: playwright-python-ui
-Version: 0.1.0
-Summary: 电子商户管理后台 UI 自动化测试
-Requires-Python: >=3.13
-Requires-Dist: pytest>=8.3.0
-Requires-Dist: pytest-playwright>=0.5.0
-Requires-Dist: python-dotenv>=1.0.0
-Requires-Dist: faker>=33.0.0
