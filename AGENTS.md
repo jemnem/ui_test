@@ -42,6 +42,17 @@ class XxxPage(BasePage, ElementPlusMixin):
 
 ### 2.2 data-testid 规范
 
+**重要：前端项目必须预埋 data-testid 属性**
+
+在开始编写测试用例之前，**必须先使用 `skills/add-data-testid` 技能为待测试的前端项目预埋元素测试属性**。这是测试用例编写的前提条件。
+
+**使用技能：**
+```
+skills/add-data-testid
+```
+
+该技能会自动分析前端代码并为关键元素添加 `data-testid` 属性，确保测试用例可以基于稳定的测试标识符编写。
+
 **前端元素必须有 data-testid 属性：**
 
 ```html
