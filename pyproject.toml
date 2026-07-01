@@ -1,0 +1,22 @@
+[project]
+name = "ui_automation_test"
+version = "0.1.0"
+description = "基于 Playwright 的 UI 自动化测试脚手架"
+requires-python = ">=3.13"
+dependencies = [
+    "pytest>=8.3.0",
+    "pytest-playwright>=0.5.0",
+    "python-dotenv>=1.0.0",
+    "faker>=33.0.0",
+    "allure-pytest>=2.13.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["projects"]
+markers = [
+    "smoke: 冒烟测试",
+    "login: 登录模块",
+    "dashboard: 仪表盘模块",
+    "product: 商品模块",
+    "order: 订单模块",
+]
